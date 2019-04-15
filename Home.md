@@ -2,5 +2,5 @@
 
 # Wertung Wiki
 
-1. Build wertung
+1. [Build wertung](https://github.com/DennyGDeChef/wertung/wiki/Build-wertung)
 2. Token-System
