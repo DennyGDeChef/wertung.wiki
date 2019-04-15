@@ -3,4 +3,4 @@
 # Wertung Wiki
 
 1. [Build wertung](https://github.com/DennyGDeChef/wertung/wiki/Build-wertung)
-2. Token-System
+2. [Token-System](https://github.com/DennyGDeChef/wertung/wiki/Token-System)
